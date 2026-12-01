@@ -4,8 +4,9 @@
 
 ประเมินราคา Web App/PWA และสร้างใบเสนอราคา A4 พร้อมสไลด์ PDF ที่ใช้แผนภาพและ Stepper
 
-- Version 1.1.1 · Catalog status Ready
-- [Installable ZIP](https://github.com/codelv8-org/skill-webapp-quotation-builder/releases/download/v1.1.1/webapp-quotation-builder-1.1.1.zip) · [SHA-256](https://github.com/codelv8-org/skill-webapp-quotation-builder/releases/download/v1.1.1/webapp-quotation-builder-1.1.1.zip.sha256)
+- Version 1.1.2 · Catalog status Ready
+- Packaging patch: Codex paths now match the catalog; skill files are unchanged from v1.1.1.
+- [Installable ZIP](https://github.com/codelv8-org/skill-webapp-quotation-builder/releases/download/v1.1.2/webapp-quotation-builder-1.1.2.zip) · [SHA-256](https://github.com/codelv8-org/skill-webapp-quotation-builder/releases/download/v1.1.2/webapp-quotation-builder-1.1.2.zip.sha256)
 - [Skill instructions](skills/webapp-quotation-builder/SKILL.md) · [Original catalog source](https://github.com/codelv8-org/skills/tree/aeacb00152863d9fd89a0d80d8a8be84fccc55b2/skills/webapp-quotation-builder)
 
 
@@ -17,7 +18,7 @@ Extract the ZIP and copy the entire webapp-quotation-builder folder to the relev
 | --- | --- | --- |
 | antigravity | .agent/skills | ~/.gemini/config/skills |
 | claude-code | .claude/skills | ~/.claude/skills |
-| codex | .agents/skills | ~/.agents/skills |
+| codex | .codex/skills | ~/.codex/skills |
 
 Start a new session in the target workspace. Check the skill instructions for optional runtimes, assets, and version requirements.
 
